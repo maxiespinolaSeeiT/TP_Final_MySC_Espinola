@@ -25,9 +25,9 @@ Una aplicación en C (SDK, *standalone*) corre en el Cortex-A9 y actúa de **con
 
 ---
 
-## 2. Arquitectura del sistema (req. 8b)
+## 2. Arquitectura del sistema
 
-![Diagrama en bloques del sistema](figures/fig_bloques_sistema.png)
+![Diagrama en bloques del sistema](doc/figures/fig_bloques_sistema.png)
 
 | Bloque | Origen | Función |
 |---|---|---|
