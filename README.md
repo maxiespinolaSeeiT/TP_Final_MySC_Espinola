@@ -46,7 +46,7 @@ Todo el IP trabaja con `s00_axi_aclk` (= `FCLK_CLK0`, 100 MHz). El reset es `s00
 
 ## 3. Diseño del IP
 
-![Diagrama en bloques interno del IP](figures/fig_bloques_ip.png)
+![Diagrama en bloques interno del IP](doc/figures/fig_bloques_ip.png)
 
 ### 3.1 `pwm_ip_v1_0.vhd` (top del IP)
 - Instancia el esclavo AXI `pwm_ip_v1_0_S00_AXI` y el `pwm_generator`.
@@ -144,17 +144,17 @@ Herramienta: **GHDL 4.1.0** (VHDL-93), testbenches autoverificables con `assert`
 | `tb_pwm_ip.vhd` | `pwm_ip_v1_0` (IP completo) | Lectura de reset por AXI; escrituras AXI de FREQ/DUTY; medición de período y ciclos en alto de `pwm_out`: 1 kHz/50 % (100 000/50 000), 100 kHz/50 % y 25 % (1000/500 y 1000/250), 10 kHz/75 % (10 000/7500) | 0 errores |
 
 ### 6.1 Esclavo AXI4-Lite
-![Simulación del esclavo AXI](figures/fig_sim_s00_axi.png)
+![Simulación del esclavo AXI](doc/figures/fig_sim_s00_axi.png)
 
 Cada escritura completa el *handshake* AW/W → B en pocos ciclos; `freq_sel_o` cambia de `1` a `3` cuando se escribe REG0 = 3, y las lecturas devuelven lo escrito.
 
 ### 6.2 Generador PWM
-![Simulación del generador](figures/fig_sim_generator.png)
+![Simulación del generador](doc/figures/fig_sim_generator.png)
 
 Arriba: un pulso de `cfg_valid` recorre el pipeline (`pipe` = 1, 2, 4, 8) y a los **5 ciclos (50 ns)** `period` y `threshold` toman los valores nuevos (1000 y 250) y el contador se reinicia. Abajo: pasaje de 1 kHz/50 % → 100 kHz/25 % → 10 kHz/75 %.
 
 ### 6.3 IP completo
-![Simulación del IP completo](figures/fig_sim_ip.png)
+![Simulación del IP completo](doc/figures/fig_sim_ip.png)
 
 Tiempos medidos desde que se activa `awvalid` en la escritura de FREQ = 3: el registro se actualiza a los 20 ns, `cfg_valid` aparece a los 30 ns y `period`/`threshold` cambian a los **80 ns (8 ciclos)**. Abajo, la salida `pwm_out` en los tres regímenes ensayados (duty medido: 50 %, 25 %, 75 %).
 
