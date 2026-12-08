@@ -1,0 +1,98 @@
+m255
+K4
+z2
+!s11e vcom 2020.1 2020.02, Feb 28 2020
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 d/home/maxi/Documentos/5B_MSC/TP_Final_MySC_Espinola/Entregable/sim
+Epwm_generator
+Z1 w1795900444
+Z2 DPx4 ieee 11 numeric_std 0 22 aU^R8eGcicLcUFIaBQSL>3
+Z3 DPx3 std 6 textio 0 22 zE1`LPoLg^DX3Oz^4Fj1K3
+Z4 DPx4 ieee 14 std_logic_1164 0 22 cVAk:aDinOX8^VGI1ekP<3
+!i122 5
+R0
+Z5 8pwm_generator.vhd
+Z6 Fpwm_generator.vhd
+l0
+L26 1
+VQOVGc[Zn3HGMX4Z[cdU`V3
+!s100 ?gkTnzoQ=:IaKj]]i;0LQ1
+Z7 OV;C;2020.1;71
+33
+Z8 !s110 1796674466
+!i10b 1
+Z9 !s108 1796674466.000000
+Z10 !s90 -reportprogress|300|-2008|pwm_generator.vhd|tb_pwm_generator.vhd|
+!s107 tb_pwm_generator.vhd|pwm_generator.vhd|
+!i113 1
+Z11 o-2008
+Z12 tExplicit 1 CvgOpt 0
+Artl
+R2
+R3
+R4
+Z13 DEx4 work 13 pwm_generator 0 22 QOVGc[Zn3HGMX4Z[cdU`V3
+!i122 5
+l74
+Z14 L44 117
+Z15 V7;k3_HF>;[R@5RmZScM?_2
+Z16 !s100 1Ig7@FnX99UDI6QM0lTIi2
+R7
+33
+R8
+!i10b 1
+R9
+R10
+Z17 !s107 tb_pwm_generator.vhd|pwm_generator.vhd|
+!i113 1
+R11
+R12
+Etb_pwm_generator
+Z18 w1796000410
+R2
+R3
+R4
+!i122 5
+R0
+Z19 8tb_pwm_generator.vhd
+Z20 Ftb_pwm_generator.vhd
+l0
+L6 1
+V[FBc536k2A`E`[bER_;if1
+!s100 lD1H^M6G9C;OfNck_bhjk2
+R7
+33
+R8
+!i10b 1
+R9
+R10
+R17
+!i113 1
+R11
+R12
+Asim
+R13
+R2
+R3
+R4
+DEx4 work 16 tb_pwm_generator 0 22 [FBc536k2A`E`[bER_;if1
+!i122 5
+l17
+Z21 L7 64
+VQ^noYFR4zSHI6A^`2=K=23
+Z22 !s100 _B?4LUBL<lSeA@2DSXM^83
+R7
+33
+R8
+!i10b 1
+R9
+R10
+R17
+!i113 1
+R11
+R12
