@@ -100,7 +100,7 @@ Base: `0x43C00000` (`XPAR_PWM_IP_0_S00_AXI_BASEADDR`).
 
 ---
 
-## 5. Aplicación en C (req. 7)
+## 5. Aplicación en C
 
 Archivo: `c/main.c` (Zynq-7000, SDK 2018.3, *standalone*). Recibe caracteres por la UART de consola del PS (`STDIN_BASEADDRESS` = PS UART0, 115200 8N1), arma una línea hasta CR/LF y la interpreta.
 
